@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Registration Form</title>
+</head>
+<body>
+
+<h1>Registration Form</h1>
+
+<form>
+
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+    <label for="fatherName">Father Name:</label><br>
+    <input type="text" id="fatherName" name="fatherName" placeholder="Enter father name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter email" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" placeholder="Enter password" required><br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" placeholder="Enter age" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="Male" required>
+    <label for="male">Male</label><br>
+
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label><br>
+
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label><br><br>
+
+    <label for="city">Select City:</label><br>
+    <select id="city" name="city" required>
+        <option value="" disabled selected>Select City</option>
+        <option value="mirpurkhas">Mirpurkhas</option>
+        <option value="karachi">Karachi</option>
+        <option value="lahore">Lahore</option>
+        <option value="islamabad">Islamabad</option>
+    </select><br><br>
+
+    <input type="checkbox" id="rememberMe" name="rememberMe">
+    <label for="rememberMe">Remember me</label><br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
